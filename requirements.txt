@@ -1,0 +1,23 @@
+# Ornish Alzheimer's Study - Olink HT Proteomics Analysis
+# Environment setup: pip install -r requirements.txt
+
+# Core data manipulation
+pandas>=2.0
+numpy>=1.24
+
+# Statistics
+scipy>=1.10
+statsmodels>=0.14
+scikit-learn>=1.3
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+adjustText>=0.8           # smart label placement on volcano/scatter plots
+
+# Pathway enrichment
+gseapy>=1.1               # Gene Ontology / KEGG enrichment analysis
+
+# Notebook environment
+jupyter>=1.0
+ipykernel>=6.0

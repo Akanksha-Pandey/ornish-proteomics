@@ -1,0 +1,28 @@
+# Data (not distributed with repo)
+data/*.csv
+data/*.tsv
+
+# Intermediate processed data
+merged_clean.csv
+
+# Zip archives
+*.zip
+
+# PDF exports (generated from markdown)
+*.pdf
+
+# Presentation
+Presentation.pptx
+
+# OS files
+.DS_Store
+.Rhistory
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
